@@ -1,10 +1,14 @@
-import hashlib
 import json
 import sqlite3
 import tempfile
 import unittest
 from pathlib import Path
-from learninglab.core import *
+from learninglab.core import (
+    AS_OF, anomaly_cases, approve_plan, baseline_anomaly_stream, budget_remaining,
+    completed_courses, connect, detect, detect_baseline_record, effective_levels,
+    export, export_baseline_anomalies, generate, reassess, recommend,
+    record_completion, rows, validate,
+)
 
 class LabTests(unittest.TestCase):
     def setUp(self):
